@@ -333,4 +333,4 @@ Texto ajustado: o subtítulo sugerido para a história dizia "liderança de prod
 
 ## 22. Prévia ao compartilhar o link (aprovado em 2026-12-12)
 
-Tags Open Graph e de cartão do X em `src/app/layout.tsx`: título, descrição e a imagem `public/og-capa-2.png` (1200 × 630), com o nome, o cargo, "Aberto a vagas de PM", a experiência em SaaS B2B / Fintech / ERP e a foto do Gustavo, no visual do site.
+Tags Open Graph e de cartão do X em `src/app/layout.tsx`: título, descrição e a imagem `public/og-capa-3.png` (1200 × 630). A capa escolhida pelo Gustavo tem a assinatura "Idalgo" com o sublinhado coral, "Product Manager", o endereço do site e a foto dele à direita. Ao trocar a capa, use um nome de arquivo novo por causa do cache.
