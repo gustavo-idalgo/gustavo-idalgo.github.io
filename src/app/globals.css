@@ -2364,3 +2364,150 @@ a.bento-card:active {
     margin-bottom: 2.5rem;
   }
 }
+
+/* ================= Aprendizados como trilha (design 23) ================= */
+.trilha-curso .rotulo-grupo {
+  margin-bottom: 12px;
+}
+.trilha-etapas {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+.trilha-etapa details {
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--fundo) 94%, var(--texto) 3%);
+}
+.trilha-ativa details {
+  border-color: color-mix(in srgb, var(--destaque) 45%, var(--borda));
+}
+.trilha-etapa summary {
+  list-style: none;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 16px 20px;
+}
+.trilha-etapa summary::-webkit-details-marker {
+  display: none;
+}
+.trilha-num {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.8rem;
+  color: var(--texto-secundario);
+}
+.trilha-nome {
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+.trilha-progresso {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.8rem;
+  color: var(--texto-secundario);
+}
+.trilha-barra {
+  grid-column: 1 / -1;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--borda);
+  overflow: hidden;
+}
+.trilha-barra span {
+  display: block;
+  height: 100%;
+  background: var(--destaque);
+  border-radius: 4px;
+}
+.trilha-conteudo {
+  padding: 0 20px 20px;
+  display: grid;
+  gap: 8px;
+}
+.trilha-resumo {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+.trilha-aplico {
+  color: var(--texto-secundario);
+  margin-bottom: 12px;
+}
+.mini-fluxo {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.mini-fluxo li {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--borda);
+  background: var(--fundo);
+  font-size: 0.9rem;
+}
+.mini-fluxo li:last-child {
+  border-color: var(--destaque);
+  color: var(--destaque);
+  font-weight: 500;
+}
+.mini-fluxo li:not(:last-child)::after {
+  content: "→";
+  margin-left: 12px;
+  color: var(--texto-secundario);
+}
+.trilha-cursos {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 8px;
+}
+.trilha-cursos li {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--borda);
+  font-size: 0.95rem;
+}
+.curso-status {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--texto-secundario);
+}
+.curso-concluido {
+  border-color: color-mix(in srgb, var(--destaque) 45%, var(--borda));
+}
+.curso-concluido .curso-status {
+  color: var(--destaque);
+}
+.curso-andamento {
+  border-color: var(--quente);
+  background: color-mix(in srgb, var(--quente) 8%, var(--fundo));
+}
+.curso-andamento .curso-status {
+  color: var(--quente);
+}
+.curso-proximo {
+  border-style: dashed;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .trilha-barra span {
+    transition: width 0.8s var(--ease-out);
+  }
+  .trilha-etapa details::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition:
+      block-size 0.3s var(--ease-out),
+      content-visibility 0.3s allow-discrete;
+  }
+  .trilha-etapa details[open]::details-content {
+    block-size: auto;
+  }
+}

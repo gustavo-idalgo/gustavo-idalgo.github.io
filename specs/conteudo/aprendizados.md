@@ -21,3 +21,6 @@ Kotlin com Spring Boot e Java entram quando os apps estiverem no ar.
 ## Fatos confirmados que vão para outras seções
 - O Gustavo escreveu as próprias skills de IA. Pode entrar no case deste site (C3).
 - Setup guiado: ideia dele para reduzir o Time to First Value (TFV) do onboarding. Vai para o case (C2).
+
+## Trilha da especialização (aprovada em 2026-12-12)
+A seção virou a trilha da AI Product Builder em 4 etapas (Pensar com IA, Estratégia, Protótipo e Validação), com fluxo, "Onde aplico" e status de cada curso. Textos em `src/conteudo/pt.ts`. Status em 2026-12-12: Pensar com IA 2/2, Estratégia 3/5, Protótipo 0/7, Validação 0/4 (curso de evals em andamento). Os cases do curso aparecem só como "Case prático".

@@ -334,3 +334,22 @@ Texto ajustado: o subtítulo sugerido para a história dizia "liderança de prod
 ## 22. Prévia ao compartilhar o link (aprovado em 2026-12-12)
 
 Tags Open Graph e de cartão do X em `src/app/layout.tsx`: título, descrição e a imagem `public/og-capa-3.png` (1200 × 630). A capa escolhida pelo Gustavo tem a assinatura "Idalgo" com o sublinhado coral, "Product Manager", o endereço do site e a foto dele à direita. Ao trocar a capa, use um nome de arquivo novo por causa do cache.
+
+## 23. Aprendizados como trilha da especialização (aprovado em 2026-12-12)
+
+A seção de aprendizados vira a trilha da especialização AI Product Builder, em 4 etapas: Pensar com IA, Estratégia, Protótipo e Validação.
+
+- Cada etapa mostra os cursos com o status (concluído, em andamento ou próximo) e o progresso.
+- Ao abrir uma etapa, aparece um mini fluxo com a ideia central e uma linha "Onde aplico".
+- Os cases do curso aparecem só como "Case prático", sem o nome das empresas.
+- Os textos foram escritos com termos que o mercado procura e passam pelo refino do Gustavo antes de publicar. A ementa do curso serve só de base: nada é copiado dela.
+
+```gherkin
+Dado que o visitante chega aos aprendizados
+Quando vê a trilha
+Então entende em que etapa o Gustavo está e quantos cursos concluiu em cada uma
+
+Dado que o visitante abre uma etapa
+Quando lê o conteúdo
+Então vê o fluxo da ideia central e onde o Gustavo aplica
+```

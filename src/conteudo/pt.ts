@@ -426,19 +426,68 @@ export const pt = {
   fotoPerfil: "/fotos/perfil-original.webp" as string | null,
   aprendizados: {
     titulo: "Aprendizados",
-    subtitulo: "Formação contínua em Product Discovery, Engenharia de Contexto e Evals de IA.",
-    concluidos: "Concluídos",
-    emAndamento: "Em andamento",
-    listaConcluidos: [
-      "Gestão de produtos: fundamentos para product builders",
-      "Gestão de produtos: Product Discovery",
-      "IA aplicada a Produto: estratégias e soluções digitais",
-      "Prompt Engineering: projetando e automatizando interações com LLMs",
-      "Context Engineering: otimização da janela de contexto de IAs",
-    ],
-    listaEmAndamento: [
-      "Especialização AI Product Builder, Alura (133 horas)",
-      "Evals de IA",
+    subtitulo:
+      "Especialização AI Product Builder, da Alura: do pensar com IA à validação com dados.",
+    trilhaNome: "AI Product Builder · Alura · 133 horas",
+    rotuloAplico: "Onde aplico",
+    rotuloFluxo: "Como funciona",
+    status: { concluido: "Concluído", andamento: "Em andamento", proximo: "Próximo" },
+    // Rascunho escrito com termos de mercado, para o Gustavo refinar (design 23).
+    etapas: [
+      {
+        nome: "Pensar com IA",
+        resumo: "Prompt e contexto como ferramentas de produto.",
+        fluxo: ["Contexto certo", "Prompt estruturado", "Resposta útil", "Julgamento humano"],
+        aplico:
+          "Escrevo specs e skills que dão contexto para a IA trabalhar com critérios claros. É assim que construo este site e o Konova FIT.",
+        cursos: [
+          { nome: "Prompt Engineering", status: "concluido" },
+          { nome: "Context Engineering", status: "concluido" },
+        ],
+      },
+      {
+        nome: "Estratégia",
+        resumo: "Descobrir o que construir e por quê, com IA no processo.",
+        fluxo: ["Oportunidade", "Discovery", "Priorização", "MVP"],
+        aplico:
+          "Discovery contínuo, priorização por impacto e esforço e escopo em versões. Usei no setup guiado, da dor no onboarding à v0 em produção.",
+        cursos: [
+          { nome: "Gestão de produtos: fundamentos", status: "concluido" },
+          { nome: "Product Discovery", status: "concluido" },
+          { nome: "IA aplicada a Produto", status: "concluido" },
+          { nome: "Design Thinking", status: "proximo" },
+          { nome: "Case prático", status: "proximo" },
+        ],
+      },
+      {
+        nome: "Protótipo",
+        resumo: "Da ideia ao protótipo funcional, sem depender de dev.",
+        fluxo: ["Ideia", "Spec", "Protótipo com IA", "Iteração"],
+        aplico:
+          "Prototipagem AI-native com Claude Code, Codex, Lovable, Supabase e n8n. Já uso essas ferramentas no dia a dia, antes de cursar esta etapa.",
+        cursos: [
+          { nome: "Claude Code", status: "proximo" },
+          { nome: "Codex", status: "proximo" },
+          { nome: "Lovable", status: "proximo" },
+          { nome: "Claude e Lovable", status: "proximo" },
+          { nome: "Supabase", status: "proximo" },
+          { nome: "Automação com n8n", status: "proximo" },
+          { nome: "Case prático", status: "proximo" },
+        ],
+      },
+      {
+        nome: "Validação",
+        resumo: "Construir é metade. A outra metade é saber se funcionou.",
+        fluxo: ["Métrica", "Dados de uso", "Teste", "Decisão"],
+        aplico:
+          "Product analytics com PostHog neste site, leitura de funil e coorte, e evals para medir a qualidade de respostas de IA, que estou estudando agora.",
+        cursos: [
+          { nome: "Microsoft Clarity", status: "proximo" },
+          { nome: "Pesquisas com Maze", status: "proximo" },
+          { nome: "Evals e observabilidade", status: "andamento" },
+          { nome: "Case prático", status: "proximo" },
+        ],
+      },
     ],
   },
   experiencia: {

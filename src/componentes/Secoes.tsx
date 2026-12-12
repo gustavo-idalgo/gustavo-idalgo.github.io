@@ -234,34 +234,58 @@ export function Fotos({ textos }: { textos: Textos["fotos"] }) {
 }
 
 export function Aprendizados({ textos }: { textos: Textos["aprendizados"] }) {
+  // Trilha da especialização em 4 etapas, cada uma com fluxo e aplicação (design 23).
   return (
     <section className="secao secao-dupla" aria-labelledby="titulo-aprendizados">
       <div className="secao-cabecalho">
         <h2 id="titulo-aprendizados">{textos.titulo}</h2>
         <p className="secao-subtitulo">{textos.subtitulo}</p>
       </div>
-      <div className="aprendizados">
-        <div className="grupo-cursos">
-          <h3 className="rotulo-grupo">{textos.emAndamento}</h3>
-          <ul>
-            {textos.listaEmAndamento.map((i) => (
-              <li key={i} className="cartao-curso cartao-andamento">
-                <span className="ponto-andamento" aria-hidden="true" />
-                {i}
+      <div className="trilha-curso">
+        <p className="rotulo-grupo">{textos.trilhaNome}</p>
+        <ol className="trilha-etapas">
+          {textos.etapas.map((e, i) => {
+            const feitos = e.cursos.filter((c) => c.status === "concluido").length;
+            const ativa = e.cursos.some((c) => c.status !== "proximo");
+            return (
+              <li key={e.nome} className={`trilha-etapa ${ativa ? "trilha-ativa" : ""}`}>
+                <details open={i === 0}>
+                  <summary>
+                    <span className="trilha-num">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="trilha-nome">{e.nome}</span>
+                    <span className="trilha-progresso">
+                      {feitos}/{e.cursos.length}
+                    </span>
+                    <span className="trilha-barra" aria-hidden="true">
+                      <span style={{ width: `${(feitos / e.cursos.length) * 100}%` }} />
+                    </span>
+                  </summary>
+                  <div className="trilha-conteudo">
+                    <p className="trilha-resumo">{e.resumo}</p>
+                    <p className="rotulo-grupo">{textos.rotuloFluxo}</p>
+                    <ol className="mini-fluxo">
+                      {e.fluxo.map((f) => (
+                        <li key={f}>{f}</li>
+                      ))}
+                    </ol>
+                    <p className="rotulo-grupo">{textos.rotuloAplico}</p>
+                    <p className="trilha-aplico">{e.aplico}</p>
+                    <ul className="trilha-cursos">
+                      {e.cursos.map((c, k) => (
+                        <li key={c.nome + k} className={`curso-${c.status}`}>
+                          <span className="curso-status">
+                            {textos.status[c.status as keyof typeof textos.status]}
+                          </span>
+                          {c.nome}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </details>
               </li>
-            ))}
-          </ul>
-        </div>
-        <div className="grupo-cursos">
-          <h3 className="rotulo-grupo">{textos.concluidos}</h3>
-          <ul className="cursos-concluidos">
-            {textos.listaConcluidos.map((i) => (
-              <li key={i} className="cartao-curso cartao-concluido">
-                {i}
-              </li>
-            ))}
-          </ul>
-        </div>
+            );
+          })}
+        </ol>
       </div>
     </section>
   );

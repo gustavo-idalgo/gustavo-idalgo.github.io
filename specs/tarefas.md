@@ -108,6 +108,8 @@ Base: [requisitos.md](requisitos.md) e [design.md](design.md), ambos aprovados e
 
 - [x] **T29. Layout das seções a partir das telas do Gustavo**: seção 21 do design. Atende: design 21.
 
+- [x] **T30. Aprendizados como trilha da especialização**: seção 23 do design. Atende: design 23.
+
 ## Etapa 2: currículo novo
 
 - [ ] **T12. Currículo gerado a partir do conteúdo do site**
