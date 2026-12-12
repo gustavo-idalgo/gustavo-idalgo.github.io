@@ -2358,3 +2358,9 @@ a.bento-card:active {
     display: none;
   }
 }
+/* Celular: respiro entre o cabeçalho das seções em duas colunas e o conteúdo. */
+@media (max-width: 55.99rem) {
+  .secao-dupla .secao-cabecalho {
+    margin-bottom: 2.5rem;
+  }
+}
