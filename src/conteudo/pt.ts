@@ -195,7 +195,7 @@ export const pt = {
   meta: {
     titulo: "Gustavo Idalgo | Product Manager",
     descricao:
-      "Product Manager de SaaS financeiro B2B. Aberto a vagas de PM Júnior ou Pleno em SaaS B2B e fintech.",
+      "Product Manager de SaaS financeiro B2B. Aberto a vagas de PM com experiência em SaaS B2B / Fintech / ERP.",
     imagemCompartilhamento: "Gustavo Idalgo, Product Manager de SaaS financeiro B2B",
   },
   pularParaConteudo: "Pular para o conteúdo",
@@ -219,7 +219,7 @@ export const pt = {
     cargoLinha1: "Product",
     cargoLinha2: "Manager",
     area: "SaaS financeiro B2B",
-    vaga: "Aberto a vagas de PM Júnior ou Pleno em SaaS B2B e fintech.",
+    vaga: "Aberto a vagas de PM com experiência em SaaS B2B / Fintech / ERP.",
     resumo:
       "Vim do onboarding de clientes para produto. Por isso desenho a partir de onde o cliente trava: ativação, primeira impressão e retenção.",
     iniciais: "GI",

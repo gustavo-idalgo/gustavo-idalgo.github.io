@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     description: textos.meta.descricao,
     images: [
       {
-        url: "/og-capa.png",
+        url: "/og-capa-2.png",
         width: 1200,
         height: 630,
         alt: textos.meta.imagemCompartilhamento,
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: textos.meta.titulo,
     description: textos.meta.descricao,
-    images: ["/og-capa.png"],
+    images: ["/og-capa-2.png"],
   },
 };
 
