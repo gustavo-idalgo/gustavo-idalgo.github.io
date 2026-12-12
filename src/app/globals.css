@@ -2300,3 +2300,34 @@ a.bento-card:active {
 .logo-traco {
   flex: none;
 }
+
+/* Correções do celular (2026-12-12) */
+/* A galeria do app empurrava a coluna da grade para fora da tela. */
+.bento {
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 48rem) {
+  .bento {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.bento-card,
+.galeria {
+  min-width: 0;
+  max-width: 100%;
+}
+/* No celular, a foto vem antes do texto, menor e alinhada à esquerda. */
+@media (max-width: 47.99rem) {
+  .apresentacao {
+    min-height: auto;
+    gap: 1.5rem;
+  }
+  .apresentacao-foto {
+    order: -1;
+  }
+  .apresentacao-foto img {
+    max-width: 9rem;
+    margin: 0;
+    border-radius: 16px;
+  }
+}
