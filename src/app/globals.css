@@ -2331,3 +2331,30 @@ a.bento-card:active {
     border-radius: 16px;
   }
 }
+
+/* Celular: a foto vira um avatar redondo acima da saudação, sem esticar
+   (o atributo height da imagem forçava a altura). Revisão de 2026-12-12. */
+.apresentacao-foto img {
+  height: auto;
+}
+@media (max-width: 47.99rem) {
+  .apresentacao {
+    gap: 1rem;
+    padding-top: 0.5rem;
+  }
+  .apresentacao .apresentacao-foto img {
+    width: 88px;
+    height: 88px;
+    max-width: none;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 22%;
+    border: 2px solid var(--destaque);
+  }
+}
+@media (max-width: 47.99rem) {
+  .acoes .acoes-divisor {
+    display: none;
+  }
+}
