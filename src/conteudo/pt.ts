@@ -195,7 +195,8 @@ export const pt = {
   meta: {
     titulo: "Gustavo Idalgo | Product Manager",
     descricao:
-      "Product Manager de SaaS financeiro B2B, em busca de vaga como PM Júnior ou Pleno.",
+      "Product Manager de SaaS financeiro B2B. Aberto a vagas de PM Júnior ou Pleno em SaaS B2B e fintech.",
+    imagemCompartilhamento: "Gustavo Idalgo, Product Manager de SaaS financeiro B2B",
   },
   pularParaConteudo: "Pular para o conteúdo",
   acessibilidade: {

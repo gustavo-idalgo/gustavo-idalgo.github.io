@@ -330,3 +330,7 @@ O Gustavo pediu uma revisão de design a outra IA e escolheu estas telas:
 5. **Ferramentas:** grade de 3 colunas, grupos renomeados (Dados e analytics, Técnico e observabilidade, Inteligência artificial, Desenvolvimento e automação) e logos de marca para Slack, Amplitude, RudderStack, Looker Studio, Antigravity, Lovable, Intercom, n8n e Gemini (pacote "logos" do Iconify, CC0). Excel, ConfigCat e Codex usam ícones de traço com a cor da marca.
 
 Texto ajustado: o subtítulo sugerido para a história dizia "liderança de produto" e "7 anos". Ficou "De aprendiz de Customer Success a Product Manager: anos resolvendo onde o cliente trava.", para não afirmar um cargo de liderança nem um número que o currículo não sustenta.
+
+## 22. Prévia ao compartilhar o link (aprovado em 2026-12-12)
+
+Tags Open Graph e de cartão do X em `src/app/layout.tsx`: título, descrição e a imagem `public/og-capa.png` (1200 × 630), com o nome, o cargo, a linha da vaga e a foto do Gustavo, no visual do site.

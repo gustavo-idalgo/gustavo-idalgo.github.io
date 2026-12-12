@@ -27,9 +27,33 @@ const mono = JetBrains_Mono({
 
 const textos = obterTextos();
 
+// Prévia ao compartilhar o link (WhatsApp, LinkedIn, Slack...): tags Open Graph.
 export const metadata: Metadata = {
+  metadataBase: new URL("https://gustavo-idalgo.github.io"),
   title: textos.meta.titulo,
   description: textos.meta.descricao,
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    url: "/",
+    siteName: "Gustavo Idalgo",
+    title: textos.meta.titulo,
+    description: textos.meta.descricao,
+    images: [
+      {
+        url: "/og-capa.png",
+        width: 1200,
+        height: 630,
+        alt: textos.meta.imagemCompartilhamento,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: textos.meta.titulo,
+    description: textos.meta.descricao,
+    images: ["/og-capa.png"],
+  },
 };
 
 // Aplica o tema salvo antes da primeira pintura, para não piscar
