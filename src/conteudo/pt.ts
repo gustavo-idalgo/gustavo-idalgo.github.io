@@ -423,7 +423,7 @@ export const pt = {
     itens: [] as { arquivo: string; legenda: string; descricao: string }[],
   },
   // Foto da apresentação: caminho em /public, ou null para mostrar as iniciais.
-  fotoPerfil: "/fotos/perfil-original.webp" as string | null,
+  fotoPerfil: "/fotos/perfil-2.webp" as string | null,
   aprendizados: {
     titulo: "Aprendizados",
     subtitulo:

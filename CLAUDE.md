@@ -56,7 +56,7 @@ Ainda não há testes automatizados.
 
 ## Imagens e currículo
 
-- `public/fotos/perfil-original.webp`: foto da apresentação.
+- `public/fotos/perfil-2.webp`: foto da apresentação.
 - `public/projetos/`: telas do app de academia (o número do CREF está desfocado).
 - `public/logos/`: ícones oficiais das empresas da experiência, usados só na história.
 - `public/curriculo.pdf`: gerado fora do repositório a partir de um HTML do Gustavo. O botão "Currículo (PDF)" só aparece se o arquivo existir. Site e currículo devem dizer as mesmas coisas.
