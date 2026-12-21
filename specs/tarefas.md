@@ -7,7 +7,7 @@ Base: [requisitos.md](requisitos.md) e [design.md](design.md), ambos aprovados e
 
 - **No ar:** v0 completa e redesenhada em https://gustavo-idalgo.github.io/ (tarefas T1 a T10 e T13 a T29).
 - **Falta para fechar a v0:** o post de lançamento no LinkedIn (parte da T11), escrito com o Gustavo e aprovado por ele antes de publicar.
-- **Depois:** currículo novo com a identidade do site (T12), fotos falando em público (C6), resultados do case do site quando houver números no PostHog e a lista "Depois da v0" no fim deste arquivo.
+- **Depois:** currículo novo com a identidade do site (T12), fotos falando em público (C6), resultados do case do site quando houver números no PostHog, o card do qualificador (T31, bloqueado até o eval) e a lista "Depois da v0" no fim deste arquivo.
 - **Observação:** a spec pede um PR por tarefa; na prática, as tarefas foram publicadas em commits direto na `main`.
 
 ## Como ler
@@ -80,6 +80,7 @@ Base: [requisitos.md](requisitos.md) e [design.md](design.md), ambos aprovados e
 - [x] **C4. [P] Habilidades**: hard skills, ferramentas e soft skills com evidência ([conteudo/habilidades.md](conteudo/habilidades.md)).
 - [x] **C5. [P] Foto**: uma foto do Gustavo para a apresentação.
 - [ ] **C6. [P] Fotos de apresentações** (a foto da palestra saiu em 2026-12-12; a seção fica escondida até haver outra): escolher e conferir as fotos (sem rostos de clientes, logos ou dados) e escrever as legendas.
+- [ ] **C8. Texto do case do qualificador** (bloqueada até o eval do projeto ter resultado): escrito com o Gustavo e aprovado por ele.
 
 ## Etapa 1.5: redesign v0.1 (aprovado em 2026-12-11)
 
@@ -115,6 +116,13 @@ Base: [requisitos.md](requisitos.md) e [design.md](design.md), ambos aprovados e
 - [ ] **T12. Currículo gerado a partir do conteúdo do site**
   Paleta Pinho, fonte Inter, fundo branco e legível por ATS. O PDF substitui o atual no botão "Currículo".
   Atende: design 9 (etapa 2). Depende de: T11.
+
+## Etapa 3: projeto de agente de IA (bloqueada)
+
+- [ ] **T31. Card e case do qualificador de contas B2B** (bloqueada até o eval do projeto ter resultado)
+  Um servidor MCP em Python que qualifica contas B2B pelo perfil de cliente ideal e envia as boas para o CRM, com evals.
+  Card na seção de projetos, com link para o repositório público, e um case curto contado no formato dos outros.
+  Atende: requisitos 5.3b. Depende de: C8, eval do projeto concluído e repositório público.
 
 ## Depois da v0 (fora deste plano)
 

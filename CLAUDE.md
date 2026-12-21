@@ -73,4 +73,4 @@ Ainda não há testes automatizados.
 
 - Uma fase por vez: perguntar, registrar na spec, construir, conferir no navegador (computador e celular) e só então publicar.
 - Mostrar texto público antes de publicar; ele chama-se Idalgo no site ("Oi, eu sou o Gustavo Idalgo." e a assinatura "Idalgo").
-- Ainda pendente: post de lançamento no LinkedIn (T11), currículo novo com a identidade do site (T12), fotos falando em público (C6) e a parte de resultados do case do site (depois de ter números no PostHog).
+- Ainda pendente: post de lançamento no LinkedIn (T11), currículo novo com a identidade do site (T12), fotos falando em público (C6), o card do qualificador de contas (T31 e C8, bloqueados até o eval do projeto) e a parte de resultados do case do site (depois de ter números no PostHog).

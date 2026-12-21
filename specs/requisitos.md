@@ -82,6 +82,22 @@ Então o card do app mostra o selo "No ar em janeiro"
 E o card não tem link para um app que não existe
 ```
 
+### 5.3b Projeto do qualificador de contas (adicionado em 2026-12-14)
+Card e case de um servidor MCP em Python. Ele busca dados públicos de uma empresa, dá uma nota de perfil de cliente ideal com os motivos e envia a conta para uma conta de teste do CRM. Só usa dados de empresa. O projeto tem evals: testes, casos reais e um juiz com rubrica.
+O card só entra no site depois que o eval tiver resultado. Os números do eval só aparecem se vierem do resultado real.
+
+```gherkin
+Dado que o eval do projeto ainda não tem resultado
+Quando o visitante vê a seção de projetos
+Então o card do qualificador não aparece
+
+Dado que o eval tem resultado e o repositório é público
+Quando o visitante abre o card
+Então encontra o link para o repositório
+E todo número mostrado vem do resultado do eval
+E não encontra dados de pessoas
+```
+
 ### 5.4 Aprendizados
 Revisado em 2026-12-11: sem aprofundar nos cursos. Duas listas, "Concluídos" e "Em andamento". Conteúdo em [conteudo/aprendizados.md](conteudo/aprendizados.md).
 
