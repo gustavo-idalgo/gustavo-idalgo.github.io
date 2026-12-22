@@ -172,7 +172,7 @@ const esteSite: Case = {
           tipo: "lista",
           itens: [
             "Nenhum número inventado. Eu não tinha dados para provar resultados dos meus cases. Em vez de estimar, decidi medir o próprio site com o PostHog: visitas que vêm do LinkedIn, downloads do currículo, cases abertos. A medição só começa depois que o visitante aceita os cookies, e o IP fica anônimo.",
-            "Identidade nova para o site e o currículo. Pesquisei combinações de cores e calculei o contraste de cada uma pelo padrão de acessibilidade WCAG antes de escolher. Na pesquisa, descobri que meu currículo atual tinha meu nome em texto branco sobre fundo escuro, que alguns sistemas de triagem (ATS) podem não ler. O currículo novo vai ser refeito com a mesma identidade do site.",
+            "Identidade nova para o site. Pesquisei combinações de cores e calculei o contraste de cada uma pelo padrão de acessibilidade WCAG antes de escolher. Na pesquisa, descobri que meu currículo antigo tinha meu nome em texto branco sobre fundo escuro, que alguns sistemas de triagem (ATS) podem não ler. Por isso, no currículo novo escolhi um layout simples, de uma coluna, para facilitar a leitura por esses sistemas.",
           ],
         },
       ],

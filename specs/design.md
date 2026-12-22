@@ -6,7 +6,7 @@ Base: [requisitos.md](requisitos.md) (aprovado em 2026-12-11)
 ## 1. Tecnologia
 
 - **Next.js com TypeScript.** O site é gerado como páginas prontas (exportação estática), sem servidor, sem login e sem banco de dados.
-- **Conteúdo separado do código.** Textos, cases, experiências e aprendizados ficam em arquivos de conteúdo. O site e o currículo leem esses mesmos arquivos (ver seção 9).
+- **Conteúdo separado do código.** Textos, cases, experiências e aprendizados ficam em arquivos de conteúdo. O site lê esses arquivos. O currículo é um PDF feito à parte (ver seção 9).
 
 ## 2. Hospedagem
 
@@ -67,7 +67,7 @@ Uso das cores na regra 60-30-10: fundo neutro na maior parte, texto em segundo p
 
 ### 5.2 Tipografia
 
-- **Inter**, uma única família, a mesma do currículo.
+- **Inter**, uma única família.
 - Só dois pesos: regular e médio.
 
 ### 5.3 Tema claro e escuro
@@ -164,16 +164,17 @@ Etapa 1 (junto com o site):
 - O site usa o currículo atual, corrigindo só o link do LinkedIn para `linkedin.com/in/gustavo-idalgo`.
 
 Etapa 2 (logo depois do site):
-- Currículo novo com a paleta Pinho e a fonte Inter, gerado a partir dos mesmos arquivos de conteúdo do site.
-- Fundo branco, com cor só em detalhes. Nenhum texto branco em faixa escura, porque os sistemas que filtram currículo (ATS) podem não ler.
-- O PDF gerado substitui o atual no botão "Currículo".
+- Decisão de 2026-12-22: o currículo não segue a identidade do site. O layout é simples, de uma coluna, para facilitar a leitura por sistemas de triagem (ATS). A diferença visual é de propósito.
+- O PDF é feito fora do repositório e entra pronto, sem edição, em `public/curriculo.pdf`. O nome do arquivo não muda, para manter os links e a medição de downloads.
+- Fundo branco e texto escuro. Nenhum texto branco em faixa escura, porque os ATS podem não ler.
 
 ```gherkin
-Dado que um texto de experiência mudou nos arquivos de conteúdo
-Quando o site e o currículo são gerados de novo
-Então os dois mostram o texto atualizado
+Dado que o currículo novo está publicado
+Quando o visitante clica em "Currículo (PDF)" ou no ícone "Baixar currículo"
+Então baixa o PDF novo, de 2 páginas e uma coluna
+E o evento de download é enviado, se ele aceitou os cookies
 
-Dado que o currículo novo foi gerado
+Dado que o currículo novo está publicado
 Quando passa por um leitor de ATS
 Então nome, contato e experiências são lidos como texto
 ```
@@ -184,7 +185,7 @@ Então nome, contato e experiências são lidos como texto
 - [x] Conta no PostHog: já existe, região EUA (`us.i.posthog.com`). Já havia um projeto, usado por outro app do Gustavo.
 - [x] Projeto do PostHog: um único projeto, renomeado para "Gustavo Idalgo" em 2026-12-11. Ele é compartilhado entre o portfólio e outro app do Gustavo.
 - [x] Anonimização de IP ligada em 2026-12-11 (vale para o projeto inteiro, inclusive o app)
-- [ ] Escolher a ferramenta que gera o PDF do currículo (fica para a etapa 2)
+- [x] Ferramenta que gera o PDF do currículo: não é mais preciso, o PDF é feito fora do repositório (seção 9)
 
 ## 11. Redesign v0.1 (aprovado em 2026-12-11)
 

@@ -7,7 +7,7 @@ Base: [requisitos.md](requisitos.md) e [design.md](design.md), ambos aprovados e
 
 - **No ar:** v0 completa e redesenhada em https://gustavo-idalgo.github.io/ (tarefas T1 a T10 e T13 a T29).
 - **Falta para fechar a v0:** o post de lançamento no LinkedIn (parte da T11), escrito com o Gustavo e aprovado por ele antes de publicar.
-- **Depois:** currículo novo com a identidade do site (T12), fotos falando em público (C6), resultados do case do site quando houver números no PostHog, o card do qualificador (T31, bloqueado até o eval) e a lista "Depois da v0" no fim deste arquivo.
+- **Depois:** fotos falando em público (C6), resultados do case do site quando houver números no PostHog, o card do qualificador (T31, bloqueado até o eval) e a lista "Depois da v0" no fim deste arquivo.
 - **Observação:** a spec pede um PR por tarefa; na prática, as tarefas foram publicadas em commits direto na `main`.
 
 ## Como ler
@@ -113,8 +113,8 @@ Base: [requisitos.md](requisitos.md) e [design.md](design.md), ambos aprovados e
 
 ## Etapa 2: currículo novo
 
-- [ ] **T12. Currículo gerado a partir do conteúdo do site**
-  Paleta Pinho, fonte Inter, fundo branco e legível por ATS. O PDF substitui o atual no botão "Currículo".
+- [x] **T12. Currículo novo, simples e de uma coluna**
+  Layout legível por ATS, diferente do site de propósito. O PDF vem pronto e substitui o `public/curriculo.pdf`, com o mesmo nome.
   Atende: design 9 (etapa 2). Depende de: T11.
 
 ## Etapa 3: projeto de agente de IA (bloqueada)
